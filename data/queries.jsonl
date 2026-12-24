@@ -1,0 +1,5 @@
+{"query": "why does KV cache memory spike with long context", "relevant": ["kv_cache.md"]}
+{"query": "what does ERR_CONN_RESET indicate", "relevant": ["network_errors.md"]}
+{"query": "how does reciprocal rank fusion merge rankings", "relevant": ["retrieval.md"]}
+{"query": "how does reciprocal rank fusion merge both rankings", "relevant": ["retrieval.md"]}
+{"query": "chunking overlap sentence boundaries", "relevant": ["guides/chunking.md"]}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-hybrid-rrf"
+version = "0.2.0"
+description = "Local hybrid search engine combining BM25, dense embeddings, and RRF"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Local Hybrid Search Engine contributors" }]
+keywords = ["search", "bm25", "sqlite", "fts5", "embeddings", "rrf"]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=2.2"]
+pdf = ["pypdf>=3.0"]
+all = ["sentence-transformers>=2.2", "pypdf>=3.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+local-hybrid-rrf = "src.cli:main"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
